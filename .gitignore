@@ -1,0 +1,7 @@
+/target/
+**/*.rs.bk
+*.pdb
+Cargo.lock
+passwords.json
+passwords.json.bak
+.env
